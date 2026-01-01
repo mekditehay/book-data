@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Android Basics",
+    "author": "KK",
+    "description": "For beginners",
+    "pdf": "https://example.com/book1.pdf"
+  },
+  {
+    "title": "Ethical Hacking",
+    "author": "KK",
+    "description": "Security basics",
+    "pdf": "https://example.com/book2.pdf"
+  }
+]
